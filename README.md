@@ -1,0 +1,1 @@
+# Top-Quranic-Ayahs-to-Destroy-Magic-and-Evil-Effects
